@@ -1,0 +1,13 @@
+/* Центрирование логотипа в navbar */
+.navbar-brand {
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+}
+@media (max-width: 991.98px) {
+    .navbar-brand {
+        text-align: center;
+        font-size: 1.25rem;
+    }
+}
+/*---*/
